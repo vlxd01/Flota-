@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Lab4 - CRUD Vehiculos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar Vehículos",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/vehiculos"
+      }
+    },
+    {
+      "name": "Buscar por ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/vehiculos/1"
+      }
+    },
+    {
+      "name": "Crear Vehículo",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"placa\": \"P456-789\",\n    \"marca\": \"Honda\",\n    \"modelo\": \"Civic EJ1\",\n    \"anio\": 1995,\n    \"kilometraje\": 145000.00,\n    \"estado\": \"En Taller\"\n}"
+        },
+        "url": "http://localhost:8080/api/vehiculos"
+      }
+    },
+    {
+      "name": "Actualizar Vehículo",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"placa\": \"P456-789\",\n    \"marca\": \"Honda\",\n    \"modelo\": \"Civic Coupe EJ1\",\n    \"anio\": 1995,\n    \"kilometraje\": 145500.00,\n    \"estado\": \"Activo\"\n}"
+        },
+        "url": "http://localhost:8080/api/vehiculos/3"
+      }
+    },
+    {
+      "name": "Eliminar Vehículo",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/vehiculos/3"
+      }
+    }
+  ]
+}

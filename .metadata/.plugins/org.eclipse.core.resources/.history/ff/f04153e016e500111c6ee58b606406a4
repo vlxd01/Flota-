@@ -1,0 +1,5 @@
+package com.ufg.lab4.model;
+
+public class Vehiculo {
+
+}
